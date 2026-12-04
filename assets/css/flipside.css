@@ -462,6 +462,11 @@ html.is-flipside body > :not(.flipside):not(.flip-disc):not(.fancybox-overlay):n
   color: var(--mute);
 }
 
+.flipside .fs-track-lede .fs-cta {
+  color: var(--accent);
+  font-weight: 700;
+}
+
 /* frames in a grid, two per row (one on phones) */
 .fs-reel {
   display: grid;
